@@ -1,0 +1,33 @@
+.HeroSection {
+  background: hsla(18, 33%, 76%, 1);
+}
+.AboutMe {
+  height: 80vh;
+  padding-top : 10rem;
+}
+
+.col1{
+  background: red;
+  width: 50px;
+  height: 100px;
+}
+
+.col2{
+  background: yellow;
+  width: 50px;
+  height: 100px;
+}
+
+#about {
+  height: 80vh;
+  padding-top:10rem ;
+}
+
+#project {
+  height: 100vh;
+}
+
+#contact {
+  height: 100vh;
+  padding-top: 10rem;
+}
